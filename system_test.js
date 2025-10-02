@@ -1,0 +1,1 @@
+console.log("MedTech Lab System: Reday for Development!");

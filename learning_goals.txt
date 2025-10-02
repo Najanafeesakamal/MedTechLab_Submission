@@ -1,0 +1,4 @@
+Learning about node.js 
+understand databases
+Integrate backend with frondend
+learn about authorisation and deployment basics of backend services
